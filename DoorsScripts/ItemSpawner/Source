@@ -1,3 +1,5 @@
+-- Credits to vynixius for the original item spawner, reuploaded since the script got deleted
+
 local players = game:GetService("Players");
 local replicatedStorage = game:GetService("ReplicatedStorage");
 
